@@ -1,0 +1,18 @@
+#pragma once
+
+#include "src/arch/control_regs.hpp"
+#include "src/arch/descriptors.hpp"
+#include "src/arch/memory.hpp"
+#include "src/arch/msrs.hpp"
+#include "src/arch/segments.hpp"
+#include "src/intrin/intrin.hpp"
+#include "src/intrin/svm.hpp"
+#include "src/intrin/vmx.hpp"
+#include "src/win/driver_object.hpp"
+#include "src/win/eprocess.hpp"
+#include "src/win/kprocess.hpp"
+#include "src/win/mmsupport.hpp"
+#include "src/win/ntstatus.hpp"
+#include "src/win/process_flags.hpp"
+#include "src/win/types.hpp"
+#include "src/win/version.hpp"
